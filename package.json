@@ -1,0 +1,14 @@
+{
+  "name": "premium-school-erp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "npx serve .",
+    "emulators": "firebase emulators:start",
+    "provision-role": "node scripts/provision-user-role.js"
+  },
+  "devDependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
